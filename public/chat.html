@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+    <link rel="stylesheet" href="css/chat.css"/>
+</head>
+<body>
+    <div class="app">
+        <aside class="left">
+            <div class="topbar">Usuarios Conectados</div>
+            <div id="users" class="users"></div>
+        </aside>
+
+        <main class="center">
+            <div class="topbar" id="roomTitle">Sala común</div>
+            <div id="messages" class="messages"></div>
+            <div id="typing" class="typing"></div>
+
+            <div class="composer">
+                <input id="msg" placeholder="Escribe un mensaje">
+                <button id="send">Enviar</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="js/chat.js"></script>
+
+</body>
+</html>

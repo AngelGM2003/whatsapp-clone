@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+body {
+    margin: 0;
+    background: #0b141a;
+    color: #e9edef;
+}
+
+.app {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 360px 1fr;
+}
+
+.left {
+    border-right: 1px solid #1f2c33;
+    background: #111b21;
+    display: flex;
+    flex-direction: column;
+}
+
+.center {
+    background: #0b141a;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    padding: 14px 16px;
+    background: #111b21;
+    border-bottom: 1px solid #1f2c33;
+    font-weight: 700;
+}
+
+.users {
+    padding: 10px;
+    overflow: auto;
+}
+
+.messages {
+    flex: 1;
+    padding: 14px;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.composer {
+    display: flex;
+    gap: 10px;
+    padding: 12px;
+    border-top: 1px solid #1f2c33;
+    background: #111b21;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #1f2c33;
+    background: #0b141a;
+    color: #e9edef;
+}
+
+button {
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 0;
+    background: #00a884;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.msg {
+    max-width: 70%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #1f2c33;
+}
+
+.msg.mine {
+    align-self: flex-end;
+    background: #005c4b;
+}
+
+.sys {
+    color: #aebac1;
+    font-size: 13px;
+}
+
+.user {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 1px solid #1f2c33;
+    align-items: center;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-weight: 700;
+}
+
+.user-status {
+    color: #aebac1;
+    font-size: 12px;
+}
+
+.typing {
+    padding: 6px 14px;
+    color: #aebac1;
+    font-size: 13px;
+    min-height: 22px;
+}
